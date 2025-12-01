@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om Sai House Keeping | Professional Cleaning Services</title>
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <span><i class="fas fa-phone-alt"></i> Call Rajesh Mahadik: 9930854969 / 8108323763</span>
+    </div>
+
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-broom"></i> Om Sai House Keeping
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-list">
+                <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                <li><a href="#about" onclick="closeMenu()">About</a></li>
+                <li><a href="#services" onclick="closeMenu()">Services</a></li>
+                <li><a href="#gallery" onclick="closeMenu()">Work Gallery</a></li>
+                <li><a href="#contact" class="btn-quote" onclick="closeMenu()">Get Quote</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Expert Cleaning Services in Naigaon & Vasai</h1>
+        <p>Specialists in Residential Cleaning, Corporate Housekeeping, Deep Cleaning, and Pest Control since 2011.</p>
+        <a href="tel:+919930854969" class="btn-quote hero-btn">Book a Service Now</a>
+    </section>
+
+    <section id="about" class="section-padding reveal">
+        <div class="about-grid">
+            <div class="about-text">
+                <div class="section-title left">
+                    <h2>About Om Sai House Keeping</h2>
+                    <p>Founded in 2011 by Rajesh Mahadik</p>
+                </div>
+                <p>We are dedicated to meeting the growing demand of the maintenance and cleaning industry. With vast experience in both residential and commercial markets, we satisfy our clients with effective professional skills.</p>
+                <br>
+                <p><strong>Our Mission:</strong> To provide environmentally sound, completely trustworthy, and professional cleaning services.</p>
+                <br>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-leaf"></i>
+                        <h4>Eco-Friendly</h4>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-user-tie"></i>
+                        <h4>Trained Staff</h4>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>On Time</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="about-img">
+                <img src="img/cleaning-staff.jpeg" alt="Staff Cleaning">
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-padding services reveal">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>We specialize in Flat Cleaning, Deep Cleaning, Acid Wash, and more.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-home"></i>
+                <h3>Residential Cleaning</h3>
+                <p>Complete flat cleaning, deep cleaning, and acid wash for homes and apartments.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-building"></i>
+                <h3>Office/Commercial</h3>
+                <p>Janitorial services, dusting, floor mopping, and workstation cleaning for corporate offices.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-tint"></i>
+                <h3>Tank Cleaning</h3>
+                <p>Specialized cleaning for Safety Toilet Tanks and Water Tanks using safe chemicals.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-bug"></i>
+                <h3>Pest Control</h3>
+                <p>Keep your environment safe and healthy with our effective pest control services.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-layer-group"></i>
+                <h3>Floor & Carpet Care</h3>
+                <p>Steam extraction, carpet shampooing, and scrubbing/polishing of marble and granite floors.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-window-maximize"></i>
+                <h3>Glass Cleaning</h3>
+                <p>Internal and external glass cleaning, including high-reach areas and facades.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section-padding reveal">
+        <div class="section-title">
+            <h2>Our Work in Action</h2>
+            <p>Click on any image to view details.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="img/glass-cleaning.jpeg" onclick="openLightbox(this)" />
+            </div>
+            <div class="gallery-item">
+                <img src="img/elevator-cleaning.jpeg" onclick="openLightbox(this)" />
+            </div>
+            <div class="gallery-item">
+                <img src="img/office-dusting.jpeg" onclick="openLightbox(this)" />
+            </div>
+            <div class="gallery-item">
+                <img src="img/floor-scrubbing.jpeg" onclick="openLightbox(this)" />
+            </div>
+        </div>
+    </section>
+
+    <div id="myLightbox" class="lightbox">
+        <span class="close" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-content" id="img01">
+    </div>
+
+    <section class="section-padding reveal trusted">
+        <div class="section-title">
+            <h2>Trusted By</h2>
+        </div>
+        <div class="clients-list">
+            <span class="client-badge">Sumit Samartha Arcade</span>
+            <span class="client-badge">Navkar Phase 1 & 2</span>
+            <span class="client-badge">Gokul Buildings</span>
+            <span class="client-badge">Sejal Tower</span>
+            <span class="client-badge">Lodha Builder Sites</span>
+            <span class="client-badge">Dattani Vertex</span>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding contact reveal">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contact Us</h3>
+                <p>Get a free quotation for your society or office today.</p>
+
+                <div class="contact-item">
+                    <i class="fas fa-user"></i> Rajesh Mahadik (Proprietor)
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i> Shop No.104, 1st Floor, Navkar City, Navkar Phase-1, Naigaon (E)
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:9930854969">9930854969</a> / 8108323763
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i> rajesh.mahadik4969@gmail.com
+                </div>
+            </div>
+
+            <div class="contact-form-area d-none">
+                <h3>Request Callback</h3>
+                <form onsubmit="submitForm(event)">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="tel" placeholder="Your Phone Number" required>
+                    <textarea rows="3" placeholder="Service Required (e.g. Deep Cleaning)"></textarea>
+                    <button type="submit" class="btn-quote" style="width:100%">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Om Sai House Keeping. All Rights Reserved.</p>
+    </footer>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+</body>
+</html>
